@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+        flex-box: dùng dể tạo layout cho các phần tử
+            1.flex-container: phần tử cha
+            2.flex-item: phần tử con
+            3.để sử dụng flex-box ta cần thêm thuộc tính
+                display:flex; cho phần tử cha
+            4.các trục trong flex-box:
+                +main-axis: trục chính, xác định hướng sắp xếp các phần tử con
+                +cross-axis: trục phụ, vuông góc với trục chính
+            5.thuộc tính
+                +flex-direction: xác định hướng sắp xếp các phần tử con
+                    -row: sắp xếp theo hàng ngang (mặc định)
+                    -row-reverse: sắp xếp theo hàng ngang ngược lại
+                    -column: sắp xếp theo cột dọc
+                    -column-reverse: sắp xếp theo cột dọc ngược lại
+
+                +flex-wrap: xác định việc có cho phép các phần tử con xuống dòng hay không
+                    -nowrap: không cho phép xuống dòng (mặc định)
+                    -wrap: cho phép xuống dòng
+                    -wrap-reverse: cho phép xuống dòng ngược lại
+                    
+                +justify-content: căn chỉnh các phần tử con trên trục chính
+                    -flex-start: căn về đầu trục chính (mặc định)
+                    -flex-end: căn về cuối trục chính
+                    -center: căn giữa trục chính
+                    -space-between: giãn đều các phần tử con, phần tử đầu và cuối sát với 2 đầu trục chính
+                    -space-around: giãn đều các phần tử con, khoảng cách giữa các phần tử con bằng nhau
+                    -space-evenly: giãn đều các phần tử con, khoảng cách giữa các phần tử con và 2 đầu trục chính bằng nhau
+
+                +gap: khoảng cách giữa các phần tử con trong flex-container
+                    
+                +align-items: căn chỉnh các phần tử con trên trục phụ
+                    -flex-start: căn về đầu trục phụ
+                    -flex-end: căn về cuối trục phụ
+                    -center: căn giữa trục phụ
+                    -stretch: giãn đều các phần tử con trên trục phụ (mặc định)
+                    -baseline: căn chỉnh các phần tử con theo dòng cơ sở văn bản của chúng
+    -->
+
+
+    <div class="container">
+        <div class="item">Box 1</div>
+        <div class="item">Box 2</div>
+        <div class="item">Box 3</div>
+        <div class="item">Box 4</div>
+    </div>
+</body>
+</html>
